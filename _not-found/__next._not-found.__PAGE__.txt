@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+b:I[484,[],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[484,[],"$f"]
+11:"MetadataBoundary"
+12:I[484,[],"$11"]
+:HL["/_next/static/css/903a3ac107bd883a.css","style"]
+2:T5e6,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://akashpbehara.github.io/#person","name":"Akash Pentha","jobTitle":"Video Editor","url":"https://akashpbehara.github.io/"},{"@type":"ProfessionalService","@id":"https://akashpbehara.github.io/#service","name":"Akash Pentha","url":"https://akashpbehara.github.io/","description":"Freelance long-form YouTube editing, short-form cuts and color grading by Akash Pentha.","founder":{"@id":"https://akashpbehara.github.io/#person"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Long-form YouTube editing","description":"Shape raw footage into a clear story, with a strong opening and a pace that gives each idea room."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Short-form editing","description":"Build a focused vertical cut for Shorts and Reels, with a hook that works on a small screen."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Color grading","description":"Balance shots, protect skin tones, and give the finished sequence a consistent look."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sound cleanup & mixing","description":"Keep dialogue clear and balance music and effects around the voice."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Captions & motion graphics","description":"Use readable captions and purposeful graphics to make complex moments easier to follow."}}]}}]}6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"wrap not-found","children":[["$","h1",null,{"children":"Page not found"}],["$","a",null,{"className":"btn secondary","href":"/","children":"Return to portfolio"}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/903a3ac107bd883a.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_53f2d8 __variable_4ecbf5","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"wrap not-found","children":[["$","h1",null,{"children":"Page not found"}],["$","a",null,{"className":"btn secondary","href":"/","children":"Return to portfolio"}]]}],[]]}],false]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0c0e"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Akash Pentha | Long-Form YouTube Video Editor"}],["$","meta","1",{"name":"description","content":"Freelance long-form YouTube editing, short-form cuts and color grading by Akash Pentha."}],["$","link","2",{"rel":"canonical","href":"https://akashpbehara.github.io/"}],["$","meta","3",{"property":"og:title","content":"Akash Pentha | Long-Form YouTube Video Editor"}],["$","meta","4",{"property":"og:description","content":"Freelance long-form YouTube editing, short-form cuts and color grading by Akash Pentha."}],["$","meta","5",{"property":"og:url","content":"https://akashpbehara.github.io/"}],["$","meta","6",{"property":"og:site_name","content":"Akash Pentha"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://akashpbehara.github.io/social-card.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Akash Pentha — Long-form YouTube video editor"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Akash Pentha | Long-Form YouTube Video Editor"}],"$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}]}],null]}],"$L1a"]}],"p":"$@1b","v":null,"s":"$6"}},"u":"$@1c","b":"K6RU9r2Wz03eITpve7KtI"}
+1d:I[6869,[],"IconMark"]
+d:null
+13:["$","meta","15",{"name":"twitter:description","content":"Freelance long-form YouTube editing, short-form cuts and color grading by Akash Pentha."}]
+14:["$","meta","16",{"name":"twitter:image","content":"https://akashpbehara.github.io/social-card.png"}]
+15:["$","meta","17",{"name":"twitter:image:alt","content":"Akash Pentha — Long-form YouTube video editor"}]
+16:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+17:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+18:["$","link","20",{"rel":"icon","href":"/monogram.svg","type":"image/svg+xml"}]
+19:["$","$L1d","21",{}]
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+6:300
+1c:true
+6:C
+8:"$undefined"
+5:"$undefined"
+1b:"$undefined"
+e:"$undefined"
